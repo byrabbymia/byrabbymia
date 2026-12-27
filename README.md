@@ -6,8 +6,8 @@ I’m **Rabby Mia**. I edit podcasts, reels and commercials. When I find myself 
 
 | Project | What it does |
 | :--- | :--- |
-| [**EditsGrab**](https://github.com/rabbyedits-ai/EditsGrab) | Prepares video and audio for Premiere Pro on macOS. Export H.264 video and AAC audio without opening Terminal. [Get the latest release →](https://github.com/rabbyedits-ai/EditsGrab/releases/latest) |
-| [**SYSPULSE**](https://github.com/rabbyedits-ai/SYSPULSE) | Keeps system stats in the macOS menu bar so you can check how your Apple silicon Mac is handling a render. |
+| [**EditsGrab**](https://github.com/byrabbymia/EditsGrab) | Prepares video and audio for Premiere Pro on macOS. Export H.264 video and AAC audio without opening Terminal. [Get the latest release →](https://github.com/byrabbymia/EditsGrab/releases/latest) |
+| [**SYSPULSE**](https://github.com/byrabbymia/SYSPULSE) | Keeps system stats in the macOS menu bar so you can check how your Apple silicon Mac is handling a render. |
 
 ## Behind the edit
 
